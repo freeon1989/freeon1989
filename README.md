@@ -27,7 +27,7 @@
 
 | Проект | Описание |
 |---|---|
-| 🛡️ **[yukio-pentest](https://github.com/freeon1989/yukio-pentest)** | Локальный ИИ-ассистент для пентеста на Kali: Qwen через Ollama, разведка, уязвимости, Wi-Fi/SMB/AD, honeypot-детект, ИИ-оркестратор, голосовой режим. |
+| 🛡️ **[yukio-pentest](https://github.com/freeon1989/yukio-pentest)** | Локальный ИИ-пентест-ассистент на Kali: Qwen через Ollama, разведка, уязвимости, Wi-Fi/SMB/AD, ИИ-оркестратор и аналитик, **самообучение** на своём опыте и **онлайн-разведка методов** (CVE/эксплойты), голосовой режим. 42 инструмента, всё локально. |
 | 📡 **[amnezia-monitor](https://github.com/freeon1989/amnezia-monitor)** | Мониторинг серверов AmneziaVPN по SSH: дашборд, DNS-журнал и уведомления (Windows, Android, macOS). |
 | 🔀 **[CascadeControl](https://github.com/freeon1989/CascadeControl)** | Панель каскада AmneziaWG + VLESS Reality: установка, автопереключение выходов и клиенты. |
 | 🎬 **[own-tube](https://github.com/freeon1989/own-tube)** | Настольный клиент YouTube и VK Видео для Windows: помощница, загрузки и встроенный AmneziaWG. |
@@ -51,7 +51,12 @@
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=freeon1989&theme=tokyonight&no-frame=true&column=7&margin-w=8" alt="Trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=freeon1989&theme=tokyonight" alt="Сводка профиля"/>
+
+<br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=freeon1989&theme=tokyonight" alt="Репозитории по языкам"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=freeon1989&theme=tokyonight" alt="Коммиты по языкам"/>
 
 </div>
 
