@@ -23,16 +23,39 @@
 
 <h2 align="center">🚀 Проекты</h2>
 
+<h3 align="center">🌐 VPN и сети</h3>
+
 <div align="center">
 
 | Проект | Описание |
 |---|---|
-| 🛡️ **[yukio-pentest](https://github.com/freeon1989/yukio-pentest)** | Локальный ИИ-пентест-ассистент на Kali: Qwen через Ollama, разведка, уязвимости, Wi-Fi/SMB/AD, ИИ-оркестратор и аналитик, **самообучение** на своём опыте и **онлайн-разведка методов** (CVE/эксплойты), голосовой режим. 42 инструмента, всё локально. |
+| 🛡️ **[FreeonVPN](https://github.com/freeon1989/amnezia-client)** | Собственный клиент AmneziaVPN (Windows, Android, Linux) с обходом РФ-подсетей, автообновлением списка и монитором приложений. |
 | 📡 **[amnezia-monitor](https://github.com/freeon1989/amnezia-monitor)** | Мониторинг серверов AmneziaVPN по SSH: дашборд, DNS-журнал и уведомления (Windows, Android, macOS). |
 | 🔀 **[CascadeControl](https://github.com/freeon1989/CascadeControl)** | Панель каскада AmneziaWG + VLESS Reality: установка, автопереключение выходов и клиенты. |
+| 📚 **[awesome-wireguard](https://github.com/freeon1989/awesome-wireguard)** | Кураторская подборка инструментов WireGuard и Tailscale. |
+
+</div>
+
+<h3 align="center">🔐 Безопасность и утилиты</h3>
+
+<div align="center">
+
+| Проект | Описание |
+|---|---|
+| 🛡️ **[yukio-pentest](https://github.com/freeon1989/yukio-pentest)** | Локальный ИИ-пентест-ассистент на Kali: Qwen через Ollama, разведка, уязвимости, Wi-Fi/SMB/AD, ИИ-оркестратор и аналитик, самообучение и онлайн-разведка методов (CVE/эксплойты), голосовой режим. 42 инструмента, всё локально. |
+| 🔑 **[PfxToPem](https://github.com/freeon1989/PfxToPem)** | Портативная Windows-утилита для локальной конвертации сертификатов PKCS#12 (`.pfx`/`.p12`) в PEM (8 режимов, включая TLS-совместимые RSA-ключи, без OpenSSL и интернета). |
+
+</div>
+
+<h3 align="center">🎬 Медиа и iOS</h3>
+
+<div align="center">
+
+| Проект | Описание |
+|---|---|
 | 🎬 **[own-tube](https://github.com/freeon1989/own-tube)** | Настольный клиент YouTube и VK Видео для Windows: помощница, загрузки и встроенный AmneziaWG. |
 | 🍏 **[RestoreAppStore](https://github.com/freeon1989/RestoreAppStore)** | Переустановка приложений из истории покупок App Store на iPhone/iPad (Windows 10/11). |
-| 📚 **[awesome-wireguard](https://github.com/freeon1989/awesome-wireguard)** · **[awesome-ios-sideloading](https://github.com/freeon1989/awesome-ios-sideloading)** | Кураторские подборки инструментов: WireGuard/Tailscale и iOS-сайдлоадинг. |
+| 📱 **[awesome-ios-sideloading](https://github.com/freeon1989/awesome-ios-sideloading)** | Кураторская подборка инструментов iOS/iPadOS-сайдлоадинга. |
 
 </div>
 
